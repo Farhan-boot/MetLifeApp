@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\data\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\data\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\concurrent\\productqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\concurrent\\productqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\backgroundqueue\\mongoqueueworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\backgroundqueue\\mongoqueueworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|d:\\nuget\\metlifegit\\metlifeapp\\metlifeapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A5CD8E1F-14D3-4502-8B12-0EBE8B564DA7}|MetLifeApp\\MetLifeApp.csproj|solutionrelative:metlifeapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Entities\\Product.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Entities\\Product.cs",
+              "RelativeToolTip": "MetLifeApp\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:13:55.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductQueue.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Concurrent\\ProductQueue.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Concurrent\\ProductQueue.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Concurrent\\ProductQueue.cs",
+              "RelativeToolTip": "MetLifeApp\\Concurrent\\ProductQueue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:13:42.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MongoQueueWorker.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\BackgroundQueue\\MongoQueueWorker.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\BackgroundQueue\\MongoQueueWorker.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\BackgroundQueue\\MongoQueueWorker.cs",
+              "RelativeToolTip": "MetLifeApp\\BackgroundQueue\\MongoQueueWorker.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowB0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T17:08:34.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Program.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Program.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Program.cs",
+              "RelativeToolTip": "MetLifeApp\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T15:48:52.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Repository\\ProductRepository.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "MetLifeApp\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T14:57:16.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "MetLifeApp\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T14:31:35.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MongoDbService.cs",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Data\\MongoDbService.cs",
+              "RelativeDocumentMoniker": "MetLifeApp\\Data\\MongoDbService.cs",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\Data\\MongoDbService.cs",
+              "RelativeToolTip": "MetLifeApp\\Data\\MongoDbService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T16:22:13.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\appsettings.json",
+              "RelativeDocumentMoniker": "MetLifeApp\\appsettings.json",
+              "ToolTip": "D:\\Nuget\\MetLifeGit\\MetLifeApp\\MetLifeApp\\appsettings.json",
+              "RelativeToolTip": "MetLifeApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-06T14:36:40.879Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
